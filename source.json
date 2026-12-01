@@ -4,8 +4,13 @@
   "version": "v2.4.0",
   "commit_sha": "4dc076a544e5297d3aeb3cb972e7614e12f5a55b",
   "url": "https://github.com/Azure/bicep-deploy",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/Azure/bicep-deploy/v2.4.0/sha256-ca1c0c4e97a67a0d431ac8d9e36fc44a3c882117fda6b228bd4f84ef76ea6c74.tar.gz",
+    "sha256": "ca1c0c4e97a67a0d431ac8d9e36fc44a3c882117fda6b228bd4f84ef76ea6c74",
+    "size_bytes": 2697762
+  }
 }
